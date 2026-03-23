@@ -19,7 +19,3 @@ An AI-powered virtual mouse that allows users to control their computer using ha
 - MediaPipe
 - PyAutoGUI
 - NumPy
-
----
-
-## 📂 Project Structure
